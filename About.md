@@ -1,2 +1,6 @@
 ### Creator
-This repositories was made by keenanyafiqy/nThis is just an simple Python
+This repositories was made by keenanyafiqy
+
+***
+
+This is just an simple Python
