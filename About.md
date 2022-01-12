@@ -1,3 +1,5 @@
 About PocketMine-MP Setup
-Creator: keenanyafiqy\n
+
+Creator: keenanyafiqy
+
 Coded by: keenanyafiqy
